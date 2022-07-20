@@ -1,0 +1,5 @@
+[Phishtool](https://app.phishtool.com/)
+[CyberChef](https://gchq.github.io/CyberChef/)
+[CyberChef Recipes](https://github.com/mattnotmax/cyberchef-recipes)
+[VirusTotal](https://www.virustotal.com/gui/home/upload)
+[Shodan](https://www.shodan.io/)
