@@ -3,3 +3,5 @@
 [CyberChef Recipes](https://github.com/mattnotmax/cyberchef-recipes)
 [VirusTotal](https://www.virustotal.com/gui/home/upload)
 [Shodan](https://www.shodan.io/)
+[Autopsy](https://www.autopsy.com/)
+[URLScan](https://urlscan.io/)
